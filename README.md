@@ -1,10 +1,16 @@
 # atlas-148-picadura
 
-64-step generative acid-line MIDI sequencer in Rust with `TRUCE` + Slint UI
+**Acid grid** · Program acid bass with accents, locks and slides.
+
+![Atlas 148 Acid grid CLAP editor with Seed, Octaves, Slide and Accent controls](docs/screenshot.png)
+
+[More in Drums and beats](https://github.com/offlineartisan/gedk-atlas#drums-and-beats) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [piducancore/picadura](https://github.com/piducancore/picadura) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — 64-step generative acid-line MIDI sequencer in Rust with `TRUCE` + Slint UI
 
 ## Download (Linux & macOS CLAP)
 
