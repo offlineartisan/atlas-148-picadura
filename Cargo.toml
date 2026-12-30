@@ -1,6 +1,6 @@
 [package]
 name = "atlas-148-picadura"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "64-step generative acid-line MIDI sequencer in Rust with `TRUCE` + Slint UI"
